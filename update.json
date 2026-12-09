@@ -1,0 +1,15 @@
+{
+  "stable": {
+    "version": "1.2.3",
+    "url": "https://github.com/Season2580/screen-translator/releases/download/v1.2.3/ScreenTranslator-Setup-1.2.3.exe",
+    "sha256": "9d0b51a1a001804a168e683862fc9afdfefd8670bcd61f8eea1e8671a7ef4a63",
+    "size": 310862985,
+    "notes": [
+      "新增 10 步新手引导：真实界面上高亮当前控件，一步一步介绍全部功能",
+      "引导可随时跳过，走完不再自动弹出；主界面「新手教程」可重看",
+      "设置新增「启动时自动打开新手引导」开关",
+      "新手教程视频重做：12 步完整上手，1.25 倍速讲解"
+    ],
+    "published": "2026-12-09"
+  }
+}
